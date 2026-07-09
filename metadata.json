@@ -1,0 +1,10 @@
+{
+  "name": "Pro AI",
+  "description": "English Speaking Teacher - Real-time conversational English practice with interactive AI teachers.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
